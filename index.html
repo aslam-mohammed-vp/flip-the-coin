@@ -10,6 +10,8 @@
       type="image/x-icon"
       sizes="96x96"
     />
+    <link rel="stylesheet" href="resources/style.css" />
+    <script src="script.js" defer></script>
 
     <title>Flip the coin | devChallenges.io</title>
 
@@ -47,9 +49,36 @@
     Random
   
     -->
+    <div class="container">
+      <h1>Flip the Coin</h1>
+      <h4 class="sub-heading">Press the coin or the button to flip the coin</h4>
+      <div class="coin-container">
+        <div class="coin" id="coin">
+          <img
+            src="resources/heads.svg"
+            alt="Coin Heads"
+            class="side heads"
+          />
+          <img
+            src="resources/tails.svg"
+            alt="Coin Tails"
+            class="side tails"
+          />
+          <img
+            src="resources/shadow.svg"
+            alt="Coin"
+            class="shadow"
+          />
+        </div>
+      </div>
+    
+      <div class="result" id="result">Heads</div>
+      <button class="flip-button" id="flip-button">RANDOM</button>
+
+    </div>
 
     <div class="author-info">
-      Coded by <a href="#">Your Name Here</a> | Challenge by
+      Coded by <a href="#">Aslam</a> | Challenge by
       <a href="https://www.devchallenges.io?ref=challenge" target="_blank"
         >devChallenges.io</a
       >.
