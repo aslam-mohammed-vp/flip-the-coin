@@ -7,15 +7,16 @@ function flipCoin() {
     const randomNumber = Math.random();
     const isHeads = randomNumber < 0.5;
 
-    coin.classList.add('flipping');
+    coin.classList.remove('flipping');
+
     result.textContent = 'Flipping...';
 
     const finalRotation = isHeads ? 1800 : 1960; // 1800 for heads, 1960 for tails
 
+    void coin.offsetWidth; // Trigger reflow to restart the animation
+    coin.classList.add('flipping');
     coin.addEventListener('animationend', () => {
-        coin.classList.remove('flipping');
         result.textContent = isHeads ? 'Heads' : 'Tails';
-        coin.classList.remove('flipping');
     });
 
     coin.style.setProperty('--final-rotation', `${finalRotation}deg`);
